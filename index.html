@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Kopi Nusantara - Secangkir cerita dalam setiap tegukanmu. Cafe modern dengan kopi pilihan dari petani lokal Indonesia.">
+  <meta name="keywords" content="cafe, coffee shop, kopi, nusantara, jakarta, indonesia">
+  <meta name="author" content="Kopi Nusantara">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kopi Nusantara - Modern Coffee Shop">
+  <meta property="og:description" content="Secangkir cerita dalam setiap tegukanmu">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/coffee.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <title>Kopi Nusantara | Modern Coffee Shop</title>
+</head>
+
+<body>
+  <!-- Loader -->
+  <div class="loader">
+    <div class="loader-content">
+      <div class="loader-coffee">
+        <img src="assets/icons/coffee.svg" alt="Loading">
+      </div>
+      <p>Menyeduh kebahagiaan...</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo cafe-name">Kopi Nusantara</a>
+
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reservation" class="nav-link">Reservasi</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <span class="icon-moon"><img src="assets/icons/moon.svg" alt="Dark mode"></span>
+          <span class="icon-sun"><img src="assets/icons/sun.svg" alt="Light mode"></span>
+        </button>
+
+        <button class="nav-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="assets/hero-bg.jpg" alt="Cafe Interior"
+        onerror="this.src='https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1920&q=80'">
+    </div>
+    <div class="hero-content">
+      <h1 class="cafe-name">Kopi Nusantara</h1>
+      <p class="tagline cafe-tagline">Secangkir cerita dalam setiap tegukanmu</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+        <a href="#reservation" class="btn btn-secondary">Reservasi Sekarang</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Menu Kami</h2>
+        <p>Nikmati berbagai pilihan kopi dan hidangan lezat yang kami sajikan dengan penuh cinta</p>
+      </div>
+
+      <div class="menu-filter fade-in">
+        <button class="filter-btn active" data-category="all">Semua</button>
+        <button class="filter-btn" data-category="coffee">Coffee</button>
+        <button class="filter-btn" data-category="non-coffee">Non-Coffee</button>
+        <button class="filter-btn" data-category="food">Food</button>
+        <button class="filter-btn" data-category="dessert">Dessert</button>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Menu items will be rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image fade-in">
+          <img src="assets/about.jpg" alt="Barista membuat kopi"
+            onerror="this.src='https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&q=80'">
+        </div>
+        <div class="about-content fade-in">
+          <h2>Cerita Kami</h2>
+          <p>Berawal dari kecintaan terhadap kopi Indonesia, Kopi Nusantara hadir untuk menghadirkan pengalaman ngopi
+            yang berbeda. Kami percaya bahwa secangkir kopi bukan sekadar minuman, melainkan sebuah perjalanan rasa.</p>
+          <p>Biji kopi kami dipilih langsung dari petani lokal di berbagai daerah Indonesia - dari Aceh Gayo hingga
+            Toraja. Setiap biji disangrai dengan penuh perhatian untuk menghasilkan cita rasa terbaik.</p>
+          <div class="about-philosophy">
+            <p>"Kami berkomitmen untuk mendukung petani kopi lokal dan menyajikan kopi berkualitas dengan harga yang
+              terjangkau."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Galeri</h2>
+        <p>Intip suasana hangat dan nyaman di cafe kami</p>
+      </div>
+
+      <div class="gallery-grid fade-in">
+        <div class="gallery-item">
+          <img src="assets/gallery-1.jpg" alt="Interior cafe"
+            onerror="this.src='https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&q=80'" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery-2.jpg" alt="Barista meracik kopi"
+            onerror="this.src='https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80'" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery-3.jpg" alt="Signature drink"
+            onerror="this.src='https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80'" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery-4.jpg" alt="Outdoor area"
+            onerror="this.src='https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600&q=80'" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery-5.jpg" alt="Biji kopi pilihan"
+            onerror="this.src='https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&q=80'" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery-6.jpg" alt="Latte art"
+            onerror="this.src='https://images.unsplash.com/photo-1534778101976-62847782c213?w=600&q=80'" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Modal -->
+  <div class="gallery-modal">
+    <button class="modal-close"><img src="assets/icons/close.svg" alt="Close"></button>
+    <img src="" alt="">
+  </div>
+
+  <!-- Menu Detail Modal -->
+  <div class="menu-modal">
+    <button class="modal-close" onclick="closeMenuModal()"><img src="assets/icons/close.svg" alt="Close"></button>
+    <div class="menu-modal-content">
+      <!-- Content will be populated by JavaScript -->
+    </div>
+  </div>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Apa Kata Mereka</h2>
+        <p>Cerita dari pelanggan setia kami</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonials will be rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section id="reservation" class="section reservation-section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Reservasi</h2>
+        <p>Pesan tempat Anda sekarang dan nikmati pengalaman ngopi terbaik</p>
+      </div>
+
+      <div class="reservation-grid">
+        <div class="reservation-form fade-in">
+          <form>
+            <div class="form-group">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tanggal">Tanggal</label>
+                <input type="date" id="tanggal" name="tanggal" required>
+              </div>
+              <div class="form-group">
+                <label for="jam">Jam</label>
+                <select id="jam" name="jam" required>
+                  <option value="">Pilih jam</option>
+                  <option value="09:00">09:00</option>
+                  <option value="10:00">10:00</option>
+                  <option value="11:00">11:00</option>
+                  <option value="12:00">12:00</option>
+                  <option value="13:00">13:00</option>
+                  <option value="14:00">14:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="16:00">16:00</option>
+                  <option value="17:00">17:00</option>
+                  <option value="18:00">18:00</option>
+                  <option value="19:00">19:00</option>
+                  <option value="20:00">20:00</option>
+                  <option value="21:00">21:00</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="jumlah">Jumlah Orang</label>
+              <select id="jumlah" name="jumlah" required>
+                <option value="">Pilih jumlah</option>
+                <option value="1">1 orang</option>
+                <option value="2">2 orang</option>
+                <option value="3">3 orang</option>
+                <option value="4">4 orang</option>
+                <option value="5">5 orang</option>
+                <option value="6-10">6-10 orang</option>
+                <option value="10+">Lebih dari 10 orang</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="catatan">Catatan (opsional)</label>
+              <textarea id="catatan" name="catatan" rows="3"
+                placeholder="Contoh: meja dekat jendela, acara ulang tahun, dll"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp" style="width: 100%">
+              Kirim via WhatsApp
+            </button>
+          </form>
+        </div>
+
+        <div class="reservation-info fade-in">
+          <h3>Informasi Kontak</h3>
+
+          <div class="info-item">
+            <div class="info-icon"><img src="assets/icons/location.svg" alt="Location"></div>
+            <div class="info-content">
+              <h4>Alamat</h4>
+              <p class="info-address">Jl. Kopi Nikmat No. 123, Jakarta Selatan</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><img src="assets/icons/phone.svg" alt="Phone"></div>
+            <div class="info-content">
+              <h4>Telepon</h4>
+              <p class="info-phone">+62 812-3456-7890</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><img src="assets/icons/email.svg" alt="Email"></div>
+            <div class="info-content">
+              <h4>Email</h4>
+              <p class="info-email">hello@kopinusantara.id</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><img src="assets/icons/clock.svg" alt="Clock"></div>
+            <div class="info-content">
+              <h4>Jam Operasional</h4>
+              <p class="info-hours-weekday">Senin - Jumat: 08:00 - 22:00</p>
+              <p class="info-hours-weekend">Sabtu - Minggu: 09:00 - 23:00</p>
+            </div>
+          </div>
+
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.2904034664!2d106.8191613!3d-6.2293867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTMnNDUuOCJTIDEwNsKwNDknMDkuMCJF!5e0!3m2!1sen!2sid!4v1234567890"
+              allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo cafe-name">Kopi Nusantara</a>
+          <p>Secangkir cerita dalam setiap tegukanmu. Tempat dimana kopi berkualitas bertemu dengan suasana yang hangat.
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reservasi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4 class="footer-title">Jam Buka</h4>
+          <ul class="footer-links">
+            <li>Senin - Jumat</li>
+            <li>08:00 - 22:00</li>
+            <li style="margin-top: 0.5rem">Sabtu - Minggu</li>
+            <li>09:00 - 23:00</li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4 class="footer-title">Follow Us</h4>
+          <div class="social-links">
+            <a href="https://instagram.com" class="social-link social-instagram" target="_blank"
+              aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="Instagram"></a>
+            <a href="https://facebook.com" class="social-link social-facebook" target="_blank"
+              aria-label="Facebook"><img src="assets/icons/facebook.svg" alt="Facebook"></a>
+            <a href="https://tiktok.com" class="social-link social-tiktok" target="_blank" aria-label="TikTok"><img
+                src="assets/icons/tiktok.svg" alt="TikTok"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 <span class="cafe-name">Kopi Nusantara</span>. All rights reserved. Made with <img
+            src="assets/icons/coffee.svg" alt="coffee" class="footer-icon"> and <img src="assets/icons/heart.svg"
+            alt="love" class="footer-icon"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
